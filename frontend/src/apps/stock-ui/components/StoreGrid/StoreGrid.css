@@ -1,0 +1,178 @@
+/* =========================
+   ROOT
+========================= */
+.store-grid-root{
+  flex:1;
+  min-height:0;
+  display:flex;
+  flex-direction:column;
+}
+
+/* =========================
+   GRID (6 STORES)
+========================= */
+.cards-wrapper{
+  flex:1;
+  min-height:0;
+
+  display:grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap:10px;
+}
+
+/* =========================
+   CARD
+========================= */
+.store-card{
+  display:flex;
+  flex-direction:column;
+
+  border-radius:10px;
+  background:rgba(10,25,30,0.95);
+  border:1px solid rgba(0,255,200,0.2);
+
+  overflow:hidden;
+  min-height:0;
+}
+
+/* =========================
+   CARD HEADER
+========================= */
+.card-header{
+  padding:5px 8px;
+  font-size:11px;
+  font-weight:700;
+  color:#00ffd0;
+
+  border-bottom:1px solid rgba(0,255,200,0.25);
+}
+
+/* =========================
+   HEADER ROW
+========================= */
+.table-head{
+  display:grid;
+
+  grid-template-columns:
+    7fr
+    1.5fr
+    1.5fr;
+
+  column-gap:6px;
+
+  padding:4px 8px;
+
+  font-size:9px;
+  font-weight:700;
+
+  color:#00ffd0;
+  background:rgba(0,255,200,0.06);
+
+  border-bottom:1px solid rgba(0,255,200,0.2);
+}
+
+/* =========================
+   BODY
+========================= */
+.table-body{
+  flex:1;
+  min-height:0;
+  overflow-y:auto;
+}
+
+/* =========================
+   ROW
+========================= */
+.row{
+  display:grid;
+
+  grid-template-columns:
+    7fr
+    1.5fr
+    1.5fr;
+
+  column-gap:6px;
+
+  align-items:center;
+
+  height:22px;
+  padding:0 8px;
+
+  font-size:10px;
+}
+
+/* =========================
+   TEXT CONTROL
+========================= */
+.table-head span,
+.row span{
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+/* =========================
+   PRODUCT COLUMN
+========================= */
+.row span:first-child{
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+/* =========================
+   UNIT COLUMN
+========================= */
+.col-u{
+  text-align:center;
+  font-family:Consolas, monospace;
+  font-size:10px;
+}
+
+/* =========================
+   STOCK COLUMN
+========================= */
+.col-s{
+  text-align:right;
+  font-family:Consolas, monospace;
+  font-size:10px;
+  letter-spacing:0.3px;
+}
+
+/* =========================
+   STOCK COLORS
+========================= */
+.stock{
+  color:#00ff66;
+  font-weight:700;
+}
+
+.stock-zero{
+  color:#ff4d4d;
+  font-weight:700;
+}
+
+/* =========================
+   ACTIVE ROW
+========================= */
+.row-active{
+  background:rgba(0,255,200,0.15);
+}
+
+/* =========================
+   HOVER
+========================= */
+.row:hover{
+  background:rgba(0,255,200,0.08);
+}
+
+/* =========================
+   SCROLLBAR (GLASS STYLE)
+========================= */
+.table-body::-webkit-scrollbar{
+  width:4px;
+}
+
+.table-body::-webkit-scrollbar-thumb{
+  background:rgba(0,255,200,0.25);
+  border-radius:10px;
+}

@@ -1,0 +1,163 @@
+/* =========================
+   PANEL
+========================= */
+.bill-panel{
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+}
+
+/* =========================
+   TITLE
+========================= */
+.bp-title{
+  height:22px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:0 8px;
+
+  font-size:11px;
+  font-weight:600;
+
+  border-bottom:1px solid rgba(0,255,200,0.1);
+}
+
+/* COLORS */
+.bp-title .store{
+  color:#00ff9c;
+}
+
+.bp-title .product{
+  color:#00e5ff;
+}
+
+.bp-title .billno{
+  color:#ff2ad4;
+  font-weight:700;
+}
+
+.bp-title .salesman{
+  color:#ff88cc;
+}
+
+/* =========================
+   GRID (PERFECT ALIGN)
+========================= */
+.bill-head,
+.bill-row{
+  display:grid;
+
+  grid-template-columns:
+    0.6fr   /* # */
+    2.8fr   /* Product */
+    0.9fr   /* Qty */
+    0.9fr   /* Dis */
+    1fr;    /* MRP */
+
+  column-gap:10px;
+  align-items:center;
+}
+
+/* =========================
+   HEADER
+========================= */
+.bill-head{
+  flex:0 0 22px;
+  padding:2px 10px 2px 8px; /* 🔥 RIGHT SPACE FOR SCROLL */
+
+  font-size:11px;
+  font-weight:700;
+
+  color:#00ffd0;
+  background:rgba(0,255,200,0.06);
+
+  border-bottom:1px solid rgba(0,255,200,0.15);
+}
+
+/* PERFECT ALIGN */
+.bill-head span{
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+}
+
+.bill-head span.r{ justify-content:flex-end; }
+.bill-head span.c{ justify-content:center; }
+
+/* =========================
+   BODY
+========================= */
+.bill-body{
+  flex:1;
+  min-height:0;
+  overflow-y:auto;
+
+  padding-right:2px;
+  scrollbar-gutter: stable;
+}
+
+/* =========================
+   ROW
+========================= */
+.bill-row{
+  padding:2px 8px;
+  font-size:11px;
+
+  border-bottom:1px solid rgba(0,255,200,0.05);
+}
+
+.bill-row:hover{
+  background:rgba(0,255,200,0.08);
+}
+
+/* =========================
+   TEXT CONTROL
+========================= */
+.bill-head span,
+.bill-row span{
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+/* =========================
+   ALIGN
+========================= */
+.r{ text-align:right; }
+.c{ text-align:center; }
+
+/* =========================
+   COLORS
+========================= */
+.product{ color:#a0d8ff; }
+
+.qty{
+  color:#00ffaa;
+  font-weight:700;
+}
+
+.dis{ color:#ffaa00; }
+
+.mrp{ color:#ffd54f; }
+
+.num{
+  font-family:Consolas, monospace;
+}
+
+/* =========================
+   EMPTY
+========================= */
+.empty{
+  padding:8px;
+  font-size:10px;
+  opacity:0.6;
+  text-align:center;
+}
+
+.bp-title{
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}

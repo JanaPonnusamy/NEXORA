@@ -1,0 +1,299 @@
+
+/* =========================
+   RESET
+========================= */
+*{
+  box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+  height:100%;
+  margin:0;
+  overflow:hidden;
+}
+
+/* =========================
+   GLOBAL
+========================= */
+body{
+  background:
+    radial-gradient(circle at 20% 20%, rgba(0,255,200,0.08), transparent 40%),
+    radial-gradient(circle at 80% 30%, rgba(0,150,255,0.08), transparent 40%),
+    radial-gradient(circle at 50% 80%, rgba(255,0,150,0.05), transparent 50%),
+    #05080b;
+
+  color:#dffdf7;
+
+  font-family:
+    Inter,
+    system-ui,
+    sans-serif;
+}
+
+/* =========================
+   ROOT
+========================= */
+.sync-layout{
+  height:100vh;
+
+  display:grid;
+
+  grid-template-rows:
+    80px
+    minmax(0,1fr)
+    28px;
+
+  overflow:hidden;
+}
+
+/* =========================
+   MAIN GRID
+========================= */
+.middle{
+  min-height:0;
+  overflow:hidden;
+
+  display:grid;
+
+  grid-template-columns:
+    320px
+    minmax(0,1fr)
+    280px;
+
+  gap:10px;
+  padding:10px;
+}
+
+/* =========================
+   COLUMN
+========================= */
+.left,
+.center,
+.right{
+  min-height:0;
+  height:100%;
+
+  display:grid;
+  gap:10px;
+}
+
+/* =========================
+   LEFT
+========================= */
+.left{
+  grid-template-rows:
+    minmax(0,1fr)
+    130px;
+}
+
+/* =========================
+   CENTER
+========================= */
+.center{
+  grid-template-rows:
+    180px
+    minmax(0,1fr)
+    minmax(0,1fr)
+    minmax(220px,0.8fr);
+}
+
+/* =========================
+   RIGHT
+========================= */
+.right{
+  grid-template-rows:
+    repeat(3,minmax(0,1fr));
+}
+
+/* =========================
+   SPLIT
+========================= */
+.row-split{
+  min-height:0;
+  height:100%;
+
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+
+/* =========================
+   PANEL
+========================= */
+.panel{
+  position:relative;
+
+  min-height:0;
+  height:100%;
+
+  display:flex;
+  flex-direction:column;
+
+  overflow:hidden;
+
+  border-radius:16px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(14,24,30,0.96),
+      rgba(6,12,18,0.96)
+    );
+
+  border:
+    1px solid rgba(0,255,200,0.14);
+
+  backdrop-filter:blur(18px);
+
+  box-shadow:
+    inset 0 1px rgba(255,255,255,0.05),
+    0 8px 30px rgba(0,0,0,0.65);
+}
+
+/* =========================
+   ACTIVE GLOW
+========================= */
+.panel::before{
+  content:"";
+
+  position:absolute;
+  inset:0;
+
+  pointer-events:none;
+
+  border-radius:inherit;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0,255,200,0.05),
+      transparent,
+      rgba(0,170,255,0.05)
+    );
+
+  opacity:0.6;
+}
+
+/* =========================
+   TITLE
+========================= */
+.panel-title{
+  height:38px;
+
+  flex-shrink:0;
+
+  display:flex;
+  align-items:center;
+
+  padding:0 14px;
+
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:1px;
+
+  color:#00ffd0;
+
+  text-transform:uppercase;
+
+  border-bottom:
+    1px solid rgba(0,255,200,0.08);
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0,255,200,0.08),
+      rgba(0,170,255,0.03)
+    );
+}
+
+/* =========================
+   PANEL CONTENT
+========================= */
+.panel-content{
+  flex:1;
+  min-height:0;
+
+  overflow:hidden;
+}
+
+/* =========================
+   SCROLL AREA
+========================= */
+.panel-scroll{
+  flex:1;
+  min-height:0;
+
+  overflow-y:auto;
+  overflow-x:hidden;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  border-top:
+    1px solid rgba(0,255,200,0.08);
+
+  color:#6ef7d8;
+
+  font-size:11px;
+
+  background:
+    rgba(0,0,0,0.25);
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+::-webkit-scrollbar{
+  width:6px;
+  height:6px;
+}
+
+::-webkit-scrollbar-thumb{
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0,255,200,0.45),
+      rgba(0,150,255,0.45)
+    );
+
+  border-radius:999px;
+}
+
+::-webkit-scrollbar-track{
+  background:transparent;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media(max-width:1600px){
+
+  .middle{
+    grid-template-columns:
+      280px
+      minmax(0,1fr)
+      240px;
+  }
+}
+
+@media(max-width:1400px){
+
+  .middle{
+    grid-template-columns:
+      260px
+      minmax(0,1fr);
+  }
+
+  .right{
+    display:none;
+  }
+}
+

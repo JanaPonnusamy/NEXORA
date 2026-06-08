@@ -1,0 +1,343 @@
+/* =========================================================
+   ROOT
+========================================================= */
+
+.logs-root{
+  height:100%;
+  overflow-y:auto;
+  overflow-x:hidden;
+
+  display:flex;
+  flex-direction:column;
+
+  gap:4px;
+
+  padding:8px;
+}
+
+/* =========================================================
+   ROW
+========================================================= */
+
+.log-row{
+
+  position:relative;
+
+  display:grid;
+
+  grid-template-columns:
+    90px
+    70px
+    170px
+    90px
+    80px
+    80px
+    110px;
+
+  align-items:center;
+
+  gap:8px;
+
+  min-height:30px;
+
+  padding:0 10px;
+
+  border-radius:10px;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255,255,255,0.02),
+      rgba(255,255,255,0.01)
+    );
+
+  border:
+    1px solid rgba(255,255,255,0.04);
+
+  font-family:
+    Consolas,
+    monospace;
+
+  font-size:11px;
+
+  overflow:hidden;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.15s ease;
+}
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.log-row:hover{
+
+  transform:translateX(1px);
+
+  border-color:
+    rgba(0,255,200,0.18);
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0,255,200,0.06),
+      rgba(0,120,255,0.02)
+    );
+}
+
+/* =========================================================
+   RUNNING ANIMATION
+========================================================= */
+
+.log-row.running::before{
+
+  content:"";
+
+  position:absolute;
+
+  inset:0;
+
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(0,255,180,0.06) 0px,
+      rgba(0,255,180,0.06) 10px,
+      transparent 10px,
+      transparent 20px
+    );
+
+  animation:
+    movingBars 1s linear infinite;
+}
+
+@keyframes movingBars{
+
+  from{
+    background-position:0 0;
+  }
+
+  to{
+    background-position:40px 0;
+  }
+}
+
+/* =========================================================
+   TIME
+========================================================= */
+
+.log-time{
+
+  color:#7fa6b2;
+
+  font-weight:600;
+}
+
+/* =========================================================
+   STORE
+========================================================= */
+
+.log-store{
+
+  font-weight:700;
+
+  text-transform:uppercase;
+}
+
+/* =========================================================
+   STORE COLORS
+========================================================= */
+
+.log-store.nma{
+  color:#00e5ff;
+}
+
+.log-store.nmc{
+  color:#00ff88;
+}
+
+.log-store.nmg{
+  color:#ff9800;
+}
+
+.log-store.nms{
+  color:#ff4fd8;
+}
+
+.log-store.nmw{
+  color:#b388ff;
+}
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.log-table{
+
+  color:#8ce7ff;
+
+  font-weight:600;
+
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.log-status{
+
+  width:max-content;
+
+  padding:3px 8px;
+
+  border-radius:999px;
+
+  font-size:10px;
+  font-weight:800;
+
+  letter-spacing:0.5px;
+}
+
+/* =========================================================
+   STATUS COLORS
+========================================================= */
+
+.log-status.running{
+
+  background:
+    rgba(0,255,136,0.14);
+
+  color:#00ff88;
+}
+
+.log-status.complete{
+
+  background:
+    rgba(0,229,255,0.14);
+
+  color:#00e5ff;
+}
+
+.log-status.hash{
+
+  background:
+    rgba(255,230,0,0.14);
+
+  color:#ffe600;
+}
+
+.log-status.diff{
+
+  background:
+    rgba(255,152,0,0.14);
+
+  color:#ff9800;
+}
+
+.log-status.error{
+
+  background:
+    rgba(255,77,90,0.14);
+
+  color:#ff4d5a;
+}
+
+/* =========================================================
+   VALUE BOXES
+========================================================= */
+
+.log-box{
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  height:22px;
+
+  border-radius:8px;
+
+  font-weight:700;
+
+  background:
+    rgba(255,255,255,0.03);
+}
+
+/* =========================================================
+   DIFF
+========================================================= */
+
+.log-diff{
+
+  color:#ffb74d;
+
+  background:
+    rgba(255,152,0,0.12);
+}
+
+/* =========================================================
+   UPDATED
+========================================================= */
+
+.log-update{
+
+  color:#00ff88;
+
+  background:
+    rgba(0,255,136,0.12);
+}
+
+/* =========================================================
+   CHUNK
+========================================================= */
+
+.log-chunk{
+
+  color:#64b5f6;
+
+  background:
+    rgba(33,150,243,0.12);
+}
+
+/* =========================================================
+   EMPTY
+========================================================= */
+
+.logs-empty{
+
+  height:100%;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  color:#607d8b;
+
+  font-size:12px;
+
+  letter-spacing:0.4px;
+}
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+.logs-root::-webkit-scrollbar{
+  width:6px;
+}
+
+.logs-root::-webkit-scrollbar-thumb{
+
+  border-radius:999px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0,255,200,0.45),
+      rgba(0,170,255,0.45)
+    );
+}
+

@@ -1,0 +1,125 @@
+/* =========================
+   PANEL
+========================= */
+.batch-panel{
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+}
+
+/* =========================
+   TITLE
+========================= */
+.bp-title{
+  height:22px;
+  display:flex;
+  align-items:center;
+  padding:0 8px;
+
+  font-size:11px;
+  border-bottom:1px solid rgba(0,255,200,0.1);
+}
+
+.bp-title .label{ color:#7fead9; }
+.bp-title .store{ color:#00ff9c; margin:0 6px; font-weight:600; }
+.bp-title .dot{ color:#00ffd0; margin:0 4px; }
+.bp-title .product{ color:#00eaff; font-weight:600; }
+
+/* =========================
+   GRID
+========================= */
+.batch-head,
+.batch-row{
+  display:grid;
+
+  grid-template-columns:
+    1.4fr
+    0.8fr
+    1.2fr
+    0.7fr
+    1.1fr
+    1.1fr
+    1.1fr
+    0.8fr
+    0.8fr;
+
+  column-gap:8px;
+  align-items:center;
+}
+
+/* =========================
+   HEADER
+========================= */
+.batch-head{
+  padding:3px 8px;
+
+  font-size:11px;
+  font-weight:700;
+
+  color:#00ffd0;
+  background:rgba(0,255,200,0.05);
+
+  border-bottom:1px solid rgba(0,255,200,0.15);
+}
+
+/* PERFECT ALIGNMENT */
+.batch-head span{
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+}
+
+.batch-head span.r{
+  justify-content:flex-end;
+}
+
+/* =========================
+   BODY
+========================= */
+.batch-body{
+  flex:1;
+  overflow:auto;
+  scrollbar-gutter: stable;
+}
+
+/* =========================
+   ROW
+========================= */
+.batch-row{
+  padding:3px 8px;
+  font-size:11px;
+  border-bottom:1px solid rgba(0,255,200,0.05);
+}
+
+.batch-row:hover{
+  background:rgba(0,255,200,0.08);
+}
+
+/* ALIGN */
+.r{ text-align:right; }
+
+/* =========================
+   COLORS
+========================= */
+.stock{ color:#00ffaa; font-weight:700; }
+.cost{ color:#00ffd0; }
+.ptr{ color:#4da6ff; }
+.mrp{ color:#ffd54a; }
+
+/* 🔥 FULL ROW COLOR */
+.batch-row.expired span{
+  color:#ff3b3b !important;
+}
+
+.batch-row.near span{
+  color:#ff9f1a !important;
+}
+
+/* TEXT CONTROL */
+.batch-head span,
+.batch-row span{
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}

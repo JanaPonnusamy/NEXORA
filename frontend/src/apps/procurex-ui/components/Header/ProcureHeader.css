@@ -1,0 +1,326 @@
+.procure-header{
+
+  width:100%;
+  height:100%;
+
+  display:grid;
+
+  grid-template-columns:
+    320px
+    minmax(0,1fr)
+    auto;
+
+  align-items:center;
+
+  gap:20px;
+
+  padding:0 18px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #111922,
+      #0d141b
+    );
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.05);
+}
+
+/* =====================================================
+   LEFT
+===================================================== */
+
+.ph-left{
+
+  min-width:0;
+
+  display:flex;
+  align-items:center;
+
+  gap:14px;
+}
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.ph-logo-wrap{
+
+  flex-shrink:0;
+}
+
+.ph-logo{
+
+  width:42px;
+  height:42px;
+
+  border-radius:12px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #00c896,
+      #009a73
+    );
+
+  box-shadow: none;
+
+  color:#04110d;
+
+  font-size:14px;
+  font-weight:800;
+
+  letter-spacing:0.5px;
+}
+
+/* =====================================================
+   BRAND
+===================================================== */
+
+.ph-brand-wrap{
+
+  min-width:0;
+
+  display:flex;
+  flex-direction:column;
+}
+
+.ph-brand{
+
+  font-size:18px;
+  font-weight:800;
+
+  letter-spacing:1.4px;
+
+  line-height:1;
+
+  color:#f4f7fa;
+}
+
+.ph-module{
+
+  margin-top:4px;
+
+  font-size:11px;
+  font-weight:600;
+
+  letter-spacing:0.6px;
+
+  color:#7f94a5;
+
+  white-space:nowrap;
+}
+
+/* =====================================================
+   CENTER
+===================================================== */
+
+.ph-center{
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0,214,143,0.10) 0%,
+      rgba(255,255,255,0.03) 100%
+    );
+
+  border:
+    1px solid rgba(0,214,143,0.16);
+
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,0.03),
+    0 0 18px rgba(0,214,143,0.05);
+}
+
+.ph-center-label{
+
+  font-size:10px;
+  font-weight:700;
+
+  letter-spacing:1px;
+
+  color:#7d91a2;
+
+  text-transform:uppercase;
+}
+
+.ph-active-supplier{
+
+  margin-top:3px;
+
+  color:#8fffd2;
+
+  font-size:16px;
+  font-weight:900;
+
+  letter-spacing:0.3px;
+
+  line-height:18px;
+
+  text-shadow:
+    0 0 14px rgba(0,214,143,0.22);
+
+  white-space:normal;
+
+  overflow:hidden;
+
+  display:-webkit-box;
+
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+}
+/* =====================================================
+   RIGHT
+===================================================== */
+
+.ph-right{
+
+  display:flex;
+  align-items:center;
+
+  gap:12px;
+}
+
+/* =====================================================
+   SESSION
+===================================================== */
+
+.ph-session-card{
+
+  min-width:92px;
+
+  height:42px;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+
+  padding:0 12px;
+
+  border-radius:10px;
+
+  background:
+    rgba(255,255,255,0.025);
+
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+.ph-session-label{
+
+  font-size:9px;
+  font-weight:700;
+
+  letter-spacing:1px;
+
+  color:#7f95a5;
+
+  text-transform:uppercase;
+}
+
+.ph-session-time{
+
+  margin-top:2px;
+
+  font-size:13px;
+  font-weight:700;
+
+  color:#edf4f8;
+}
+
+/* =====================================================
+   USER
+===================================================== */
+
+.ph-user-card{
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+
+  padding-right:4px;
+}
+
+.ph-user-name{
+
+  font-size:13px;
+  font-weight:700;
+
+  color:#edf4f8;
+}
+
+.ph-user-role{
+
+  margin-top:2px;
+
+  font-size:10px;
+  font-weight:600;
+
+  color:#7f95a5;
+}
+
+/* =====================================================
+   BUTTON
+===================================================== */
+
+.ph-logout{
+
+  height:36px;
+
+  padding:0 16px;
+
+  border:none;
+  outline:none;
+
+  border-radius:10px;
+
+  background:#17212b;
+
+  border: 1px solid rgba(255,255,255,0.04);
+
+  color:#dce5ec;
+
+  font-size:12px;
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:
+    background 0.18s ease,
+    border-color 0.18s ease,
+    transform 0.18s ease;
+}
+
+.ph-logout:hover{
+
+  background:#1d2a36;
+
+  transform:
+    translateY(-1px);
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width:1400px){
+
+  .procure-header{
+
+    grid-template-columns:
+      280px
+      minmax(0,1fr)
+      auto;
+
+    gap:14px;
+  }
+
+  .ph-user-role{
+
+    display:none;
+  }
+}

@@ -1,0 +1,113 @@
+/* =====================================================
+   ROOT
+===================================================== */
+
+:root{
+
+  --px-bg:#091018;
+
+  --px-panel:#0d141b;
+
+  --px-panel-2:#111922;
+
+  --px-border:
+    rgba(255,255,255,0.05);
+
+  --px-border-strong:
+    rgba(255,255,255,0.08);
+
+  --px-text:#edf4f8;
+
+  --px-text-soft:#8ea1b2;
+
+  --px-green:#00d090;
+
+  --px-green-soft:
+    rgba(0,208,144,0.12);
+
+  --px-amber:#ffcb73;
+
+  --px-red:#ff7b7b;
+
+  --px-blue:#7fb8ff;
+
+  --px-shadow:
+
+    0 10px 30px
+    rgba(0,0,0,0.22);
+
+  --px-radius:12px;
+}
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+*::-webkit-scrollbar{
+
+  width:10px;
+  height:10px;
+}
+
+*::-webkit-scrollbar-track{
+
+  background:#0c1218;
+}
+
+*::-webkit-scrollbar-thumb{
+
+  background:#1c2a35;
+
+  border-radius:999px;
+}
+
+/* =====================================================
+   SELECTION
+===================================================== */
+
+::selection{
+
+  background:
+    rgba(0,208,144,0.22);
+
+  color:#ffffff;
+}
+
+/* =====================================================
+   FOCUS
+===================================================== */
+
+input:focus,
+button:focus{
+
+  box-shadow: none;
+}
+
+/* =====================================================
+   ANIMATION
+===================================================== */
+
+.panel-fade{
+
+  animation:
+    panelFade 0.18s ease;
+}
+
+@keyframes panelFade{
+
+  from{
+
+    opacity:0;
+
+    transform:
+      translateY(3px);
+  }
+
+  to{
+
+    opacity:1;
+
+    transform:
+      translateY(0);
+  }
+}

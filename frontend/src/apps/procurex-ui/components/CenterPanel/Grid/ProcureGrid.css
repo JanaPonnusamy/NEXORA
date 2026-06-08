@@ -1,0 +1,366 @@
+/* ProcureGrid.css
+   - Dark theme
+   - Reduced font sizes
+   - Final-only edited highlight (dark)
+   - ACC no aggressive highlight
+   - 90D styling and pack/sugg colors
+   - Ensures final_qty stays right-aligned in edit mode
+*/
+
+/* Theme tokens */
+.procure-grid-theme {
+  --px-bg-1: #07111a;
+  --px-bg-2: #061019;
+  --px-header-bg: #0d1722;
+  --px-muted: #89a7bb;
+  --px-text: #d9e5ef;
+  --px-accent: #24c4ff;
+  --px-row-border: rgba(255,255,255,0.03);
+  --px-focus: rgba(36,196,255,0.06);
+  --px-edit-highlight: rgba(72, 200, 255, 0.035);
+  font-family: Inter, "Segoe UI", system-ui, -apple-system, "Segoe UI Emoji", sans-serif;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+/* Wrapper */
+.procure-grid-wrapper {
+  width: 100%;
+  height: 100%;
+  min-height: 72vh;
+  box-sizing: border-box;
+}
+
+/* Root and background */
+.procure-grid-theme .ag-root,
+.procure-grid-theme .ag-root-wrapper {
+  border: none;
+  background: linear-gradient(180deg, var(--px-bg-1), var(--px-bg-2));
+}
+
+/* Header */
+.procure-grid-theme .ag-header {
+  background: var(--px-header-bg);
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.procure-grid-theme .ag-header-cell {
+  padding: 6px 8px;
+  border-right: none;
+  display: flex;
+  align-items: center;
+  height: 34px;
+}
+
+/* header alignment helpers */
+.px-header-left .ag-header-cell-label,
+.px-header-left .ag-header-cell-text { justify-content: flex-start; text-align: left; }
+.px-header-right .ag-header-cell-label,
+.px-header-right .ag-header-cell-text { justify-content: flex-end; text-align: right; }
+
+.procure-grid-theme .ag-header-cell-text {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--px-muted);
+  text-transform: uppercase;
+}
+
+/* Rows and cells */
+.procure-grid-theme .ag-row {
+  border-bottom: 1px solid var(--px-row-border);
+  background: var(--px-bg-1);
+  transition: background 120ms ease;
+  min-height: 36px;
+}
+
+/* Hover */
+.procure-grid-theme .ag-row:hover {
+  background: #0b1822;
+}
+
+/* Focused row: dark subtle tint only (no bright glow) */
+.procure-grid-theme .ag-row-focus,
+.procure-grid-theme .ag-row-focused,
+.procure-grid-theme .ag-row-selected {
+  background: linear-gradient(90deg, rgba(255,255,255,0.008), rgba(255,255,255,0.00));
+}
+
+/* Row status tints (very subtle, dark) - reduced brightness to avoid 'bright' look */
+.procure-grid-theme .px-row-assigned {
+  background: rgba(0,255,145,0.015) !important;
+  color: inherit;
+}
+
+.procure-grid-theme .px-row-partial {
+  background: rgba(255,214,92,0.018) !important;
+  color: inherit;
+}
+
+.procure-grid-theme .px-row-skipped {
+  background: rgba(255,84,84,0.018) !important;
+  color: inherit;
+}
+
+.procure-grid-theme .px-row-failed {
+  background: rgba(255,0,0,0.020) !important;
+  color: inherit;
+}
+
+.ag-cell-inline-editing input {
+  text-align: right !important;
+}
+
+/* Cells */
+.procure-grid-theme .ag-cell {
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  border-right: none;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--px-text);
+  background: transparent;
+  height: 36px;
+}
+
+/* Right aligned numeric cells */
+.procure-grid-theme .px-cell-right {
+  justify-content: flex-end;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Product cell */
+.procure-grid-theme .px-cell-product {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 12px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* Column-specific font colors (no background unless noted) */
+.procure-grid-theme .px-cell-pack { color: #ffd86b; } /* yellow */
+.procure-grid-theme .px-cell-stock { color: #2fd07a; } /* dark green */
+.procure-grid-theme .px-cell-sugg { color: #ffb86b; } /* dark orange */
+
+/* 90D column specific color */
+.procure-grid-theme .px-cell-90d { color: #ffb3b3; } /* subtle red tint for 90D if needed */
+
+/* Movement column: font color only */
+.procure-grid-theme .px-mov-fast { color: #5affbe; background: transparent; }
+.procure-grid-theme .px-mov-safe { color: #49d3ff; background: transparent; }
+.procure-grid-theme .px-mov-low { color: #ffca6d; background: transparent; }
+.procure-grid-theme .px-mov-out { color: #ff7d7d; background: transparent; }
+
+/* Final qty: edited highlight (dark subtle background) and status font colors */
+.procure-grid-theme .px-cell-final-edited {
+  background: var(--px-edit-highlight);
+  box-shadow: inset 0 0 0 1px rgba(72,200,255,0.05);
+}
+
+/* Final font colors by status (font only) */
+.procure-grid-theme .px-final-assigned { color: #58ffaf; font-weight: 800; }
+.procure-grid-theme .px-final-partial { color: #ffd86b; font-weight: 800; }
+.procure-grid-theme .px-final-skipped { color: #ff8787; font-weight: 800; }
+
+/* Accepted column: subtle indicator only (no background) */
+.procure-grid-theme .px-acc-diff { color: #ffd; opacity: 0.95; }
+
+/* Hold column font colors */
+.procure-grid-theme .px-hold-now { color: #7fb7ff; }    /* blue */
+.procure-grid-theme .px-hold-demand { color: #ffb86b; } /* orange/yellow */
+.procure-grid-theme .px-hold-sale { color: #bfffe0; }   /* greenish */
+
+/* Status chip */
+.px-status-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 11px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* Editable cell focus: subtle and accessible (no white box) */
+.procure-grid-theme .ag-cell-focus {
+  outline: 2px solid rgba(255,255,255,0.01);
+  outline-offset: 1px;
+  box-shadow: none;
+}
+
+/* Inline editing style: subtle, dark-friendly */
+.procure-grid-theme .ag-cell-inline-editing {
+  background: var(--px-edit-highlight);
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px rgba(36,196,255,0.06);
+}
+
+/* Ensure final_qty edit input stays right-aligned (no centering) */
+.procure-grid-theme .ag-cell-inline-editing input,
+.procure-grid-theme .ag-cell-inline-editing .ag-input-field {
+  background: transparent !important;
+  color: #ffffff !important;
+  border: none !important;
+  outline: none !important;
+  padding: 0 8px !important;
+  font-weight: 800 !important;
+  font-size: 12px !important;
+  text-align: right !important; /* enforce right alignment in edit mode */
+}
+
+/* Edited cell subtle border */
+.procure-grid-theme .px-cell-edited {
+  box-shadow: inset 0 0 0 1px rgba(72,200,255,0.06);
+}
+
+/* Action cells (icons) */
+.px-cell-action {
+  justify-content: center;
+  color: var(--px-text);
+}
+
+/* Danger color */
+.px-cell-danger {
+  color: #ff6666;
+}
+
+/* Tooltip style */
+.ag-tooltip {
+  background: rgba(10, 14, 18, 0.95);
+  color: var(--px-text);
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 12px;
+}
+
+/* Accessibility: focusable action icons */
+.procure-grid-theme .ag-cell .px-action-btn {
+  background: transparent;
+  border: none;
+  color: var(--px-muted);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+}
+.procure-grid-theme .ag-cell .px-action-btn:focus {
+  outline: 2px solid var(--px-focus);
+}
+
+/* Hide horizontal scroll only when columns fit; AG Grid API handles sizing */
+.procure-grid-theme .ag-body-horizontal-scroll {
+  display: none;
+}
+/* =====================================================
+   ACTIVE ROW SYSTEM
+===================================================== */
+
+/* remove AG Grid default white selection */
+
+.procure-grid-theme .ag-row-selected,
+.procure-grid-theme .ag-row-focus,
+.procure-grid-theme .ag-row-focused{
+  background:inherit !important;
+}
+
+.procure-grid-theme .ag-cell-focus{
+  outline:none !important;
+  border:none !important;
+  box-shadow:none !important;
+}
+
+/* current row */
+
+.procure-grid-theme .ag-row:has(.ag-cell-focus){
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0,255,174,0.06),
+      rgba(0,255,174,0.015)
+    ) !important;
+
+  border-top:
+    1px solid rgba(0,255,174,0.15);
+
+  border-bottom:
+    1px solid rgba(0,255,174,0.15);
+
+  box-shadow:
+    inset 4px 0 0 #00ffae,
+    0 0 10px rgba(0,255,174,0.08);
+}
+
+/* assigned active row */
+
+.procure-grid-theme
+.px-row-assigned:has(.ag-cell-focus){
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0,255,145,0.09),
+      rgba(0,255,145,0.02)
+    ) !important;
+
+  box-shadow:
+    inset 4px 0 0 #00ff91,
+    0 0 12px rgba(0,255,145,0.08);
+}
+
+/* partial active row */
+
+.procure-grid-theme
+.px-row-partial:has(.ag-cell-focus){
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255,214,92,0.10),
+      rgba(255,214,92,0.02)
+    ) !important;
+
+  box-shadow:
+    inset 4px 0 0 #ffd65c,
+    0 0 12px rgba(255,214,92,0.08);
+}
+
+/* skipped active row */
+
+.procure-grid-theme
+.px-row-skipped:has(.ag-cell-focus){
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255,84,84,0.10),
+      rgba(255,84,84,0.02)
+    ) !important;
+
+  box-shadow:
+    inset 4px 0 0 #ff5454,
+    0 0 12px rgba(255,84,84,0.08);
+}
+
+/* failed active row */
+
+.procure-grid-theme
+.px-row-failed:has(.ag-cell-focus){
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255,0,0,0.12),
+      rgba(255,0,0,0.03)
+    ) !important;
+
+  box-shadow:
+    inset 4px 0 0 #ff0000,
+    0 0 12px rgba(255,0,0,0.08);
+}

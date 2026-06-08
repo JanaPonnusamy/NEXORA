@@ -1,0 +1,66 @@
+.supplier-filters{
+
+  width:100%;
+
+  display:flex;
+  align-items:center;
+
+  gap:6px;
+
+  overflow-x:auto;
+  overflow-y:hidden;
+
+  scrollbar-width:none;
+}
+
+.supplier-filters::-webkit-scrollbar{
+
+  display:none;
+}
+
+.sf-chip{
+
+  flex:none;
+
+  height:24px;
+
+  padding:0 10px;
+
+  border:none;
+  outline:none;
+
+  border-radius:999px;
+
+  background:#101820;
+
+  border:
+    1px solid rgba(255,255,255,0.035);
+
+  color:#76899a;
+
+  font-size:10px;
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.sf-chip:hover{
+
+  background:#15202a;
+}
+
+.sf-chip.active{
+
+  background:
+    rgba(0,208,144,0.10);
+
+  border-color:
+    rgba(0,208,144,0.15);
+
+  color:#74dfbc;
+}

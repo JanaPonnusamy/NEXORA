@@ -1,0 +1,366 @@
+
+/* =========================================================
+   STORE CARD
+========================================================= */
+
+.sr-card{
+
+  position:relative;
+
+  display:flex;
+  flex-direction:column;
+
+  gap:10px;
+
+  padding:14px;
+
+  border-radius:16px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(10,20,28,0.96),
+      rgba(6,12,18,0.96)
+    );
+
+  border:
+    1px solid rgba(0,255,200,0.12);
+
+  overflow:hidden;
+
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+
+  cursor:pointer;
+}
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.sr-card:hover{
+
+  transform:translateY(-1px);
+
+  border-color:
+    rgba(0,255,200,0.35);
+
+  box-shadow:
+    0 8px 24px rgba(0,255,200,0.08);
+}
+
+/* =========================================================
+   ACTIVE
+========================================================= */
+
+.sr-card.active{
+
+  border-color:
+    rgba(0,255,200,0.45);
+
+  box-shadow:
+    0 0 18px rgba(0,255,200,0.14);
+}
+
+/* =========================================================
+   SELECTED
+========================================================= */
+
+.sr-card.selected{
+
+  border-color:#00ffd0;
+
+  box-shadow:
+    0 0 22px rgba(0,255,200,0.18);
+}
+
+/* =========================================================
+   OFFLINE
+========================================================= */
+
+.sr-card.offline{
+
+  opacity:0.35;
+
+  filter:grayscale(0.3);
+}
+
+/* =========================================================
+   TOP ROW
+========================================================= */
+
+.sr-top{
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  gap:10px;
+}
+
+/* =========================================================
+   LEFT
+========================================================= */
+
+.sr-left{
+
+  display:flex;
+  align-items:center;
+
+  gap:10px;
+
+  min-width:0;
+}
+
+/* =========================================================
+   CHECKBOX
+========================================================= */
+
+.sr-left input{
+
+  width:14px;
+  height:14px;
+
+  accent-color:#00ffd0;
+}
+
+/* =========================================================
+   STATUS DOT
+========================================================= */
+
+.sr-dot{
+
+  width:10px;
+  height:10px;
+
+  border-radius:50%;
+}
+
+.sr-dot.on{
+
+  background:#00ff88;
+
+  box-shadow:
+    0 0 10px rgba(0,255,136,0.8);
+}
+
+.sr-dot.off{
+
+  background:#ff4d5a;
+
+  box-shadow:
+    0 0 8px rgba(255,77,90,0.5);
+}
+
+/* =========================================================
+   STORE NAME
+========================================================= */
+
+.sr-name{
+
+  font-size:15px;
+  font-weight:700;
+
+  color:#d7fff7;
+
+  letter-spacing:0.3px;
+
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+/* =========================================================
+   PERCENT
+========================================================= */
+
+.sr-percent{
+
+  font-size:13px;
+  font-weight:700;
+
+  color:#00ffd0;
+
+  min-width:42px;
+
+  text-align:right;
+}
+
+/* =========================================================
+   CURRENT TABLE
+========================================================= */
+
+.sr-table-row{
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  gap:10px;
+
+  min-height:18px;
+}
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.sr-table{
+
+  font-size:12px;
+  font-weight:600;
+
+  color:#7cecff;
+
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+/* =========================================================
+   TIME
+========================================================= */
+
+.sr-time{
+
+  font-size:11px;
+
+  color:#7a97a5;
+
+  flex-shrink:0;
+}
+
+/* =========================================================
+   LAST SYNC
+========================================================= */
+
+.sr-last-sync{
+
+  font-size:11px;
+
+  color:#7ceca9;
+
+  opacity:0.9;
+}
+
+/* =========================================================
+   PROGRESS WRAP
+========================================================= */
+
+.sr-progress-wrap{
+
+  position:relative;
+
+  width:100%;
+  height:8px;
+
+  overflow:hidden;
+
+  border-radius:999px;
+
+  background:
+    rgba(255,255,255,0.06);
+}
+
+/* =========================================================
+   PROGRESS BAR
+========================================================= */
+
+.sr-progress-bar{
+
+  position:relative;
+
+  height:100%;
+  width:0%;
+
+  border-radius:999px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #00ffd0,
+      #00aaff
+    );
+
+  transition:
+    width 0.35s ease;
+}
+
+/* =========================================================
+   RUNNING ANIMATION
+========================================================= */
+
+.sr-progress-bar.running::after{
+
+  content:"";
+
+  position:absolute;
+  inset:0;
+
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(255,255,255,0.18) 0px,
+      rgba(255,255,255,0.18) 10px,
+      transparent 10px,
+      transparent 20px
+    );
+
+  animation:
+    srMove 1s linear infinite;
+}
+
+@keyframes srMove{
+
+  from{
+    background-position:0 0;
+  }
+
+  to{
+    background-position:40px 0;
+  }
+}
+
+/* =========================================================
+   BOTTOM STATUS
+========================================================= */
+
+.sr-status{
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  gap:10px;
+
+  font-size:11px;
+}
+
+/* =========================================================
+   STATUS TEXT
+========================================================= */
+
+.sr-state{
+
+  color:#00ffd0;
+  font-weight:600;
+}
+
+.sr-state.idle{
+  color:#78909c;
+}
+
+.sr-state.running{
+  color:#00ff88;
+}
+
+.sr-state.complete{
+  color:#00e5ff;
+}
+
+.sr-state.error{
+  color:#ff5f6d;
+}
+

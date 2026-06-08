@@ -1,0 +1,97 @@
+/* =========================
+   ROOT (REQUIRED FOR GRID SYSTEM)
+========================= */
+#root{
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+}
+.stock-root{
+  flex:1;
+  min-height:0;
+
+  display:flex;
+  flex-direction:column;
+
+  overflow:hidden;   /* 🔥 CRITICAL */
+}
+/* =========================
+   GLOBAL SPACING SYSTEM
+========================= */
+:root{
+  --pad-x: clamp(10px, 1vw, 18px);
+  --pad-y: clamp(6px, 0.8vh, 12px);
+  --gap: clamp(8px, 1vh, 14px);
+}
+
+/* =========================
+   MAIN GRID (DO NOT CHANGE)
+========================= */
+.app-grid{
+  flex:1;
+  min-height:0;
+
+  display:grid;
+
+  grid-template-rows:
+    60px
+    52px
+    minmax(0, 0.38fr)
+    minmax(0, 0.62fr)
+    26px;
+
+  gap: var(--gap);
+  padding: var(--pad-y) var(--pad-x);
+
+  overflow:hidden;
+}
+
+/* =========================
+   GRID CHILD CONTROL
+========================= */
+.app-grid > *{
+  min-height:0;
+  min-width:0;
+  overflow:hidden;
+}
+
+/* =========================
+   CONTAINERS
+========================= */
+.store-area,
+.bottom-panel{
+  min-height:0;
+}
+
+/* =========================
+   STORE WRAPPER
+========================= */
+.store-area-inner{
+  height:100%;
+  min-height:0;
+  display:flex;
+  flex-direction:column;
+}
+
+/* =========================
+   TABLE SCROLL AREAS
+========================= */
+.table-body,
+.sales-body,
+.pp-body,
+.bill-body,
+.batch-body{
+  overflow:auto;
+  min-height:0;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer{
+  height:26px;
+  display:flex;
+  align-items:center;
+  font-size:11px;
+  color:#9fffe0;
+}

@@ -1,0 +1,220 @@
+.workspace-landing{
+
+  width:100vw;
+  height:100vh;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  background:
+    radial-gradient(
+      circle at top,
+      #122131,
+      #091018 60%
+    );
+
+  padding:24px;
+}
+
+.wl-card{
+
+  width:100%;
+  max-width:720px;
+
+  padding:32px;
+
+  border-radius:18px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(17,25,36,0.98),
+      rgba(10,16,24,0.98)
+    );
+
+  border:
+    1px solid rgba(255,255,255,0.06);
+
+  box-shadow:
+    0 20px 60px rgba(0,0,0,0.35);
+}
+
+.wl-header{
+
+  display:flex;
+  align-items:center;
+
+  gap:18px;
+
+  margin-bottom:32px;
+}
+
+.wl-logo{
+
+  width:64px;
+  height:64px;
+
+  border-radius:14px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  background:#00ffae;
+
+  color:#091018;
+
+  font-size:24px;
+  font-weight:900;
+}
+
+.wl-title{
+
+  color:white;
+
+  font-size:26px;
+  font-weight:900;
+}
+
+.wl-subtitle{
+
+  margin-top:4px;
+
+  color:#8ea0b3;
+
+  font-size:13px;
+}
+
+.wl-form{
+
+  display:grid;
+
+  grid-template-columns:
+    repeat(3,minmax(0,1fr));
+
+  gap:16px;
+}
+
+.wl-group{
+
+  display:flex;
+  flex-direction:column;
+
+  gap:8px;
+}
+
+.wl-group label{
+
+  color:#7f93a8;
+
+  font-size:12px;
+  font-weight:700;
+
+  text-transform:uppercase;
+}
+
+.wl-group select{
+
+  height:44px;
+
+  padding:0 12px;
+
+  border-radius:10px;
+
+  border:
+    1px solid rgba(255,255,255,0.08);
+
+  background:#111a24;
+
+  color:white;
+
+  outline:none;
+}
+
+.wl-group select:focus{
+
+  border-color:
+    rgba(0,255,174,0.5);
+}
+
+.wl-status-row{
+
+  display:flex;
+
+  gap:12px;
+
+  margin-top:24px;
+}
+
+.wl-status{
+
+  padding:8px 14px;
+
+  border-radius:999px;
+
+  font-size:11px;
+  font-weight:800;
+
+  letter-spacing:0.6px;
+}
+
+.wl-status.active{
+
+  background:
+    rgba(0,255,174,0.12);
+
+  color:#00ffae;
+}
+
+.wl-status.closed{
+
+  background:
+    rgba(255,84,84,0.12);
+
+  color:#ff8585;
+}
+
+.wl-footer{
+
+  margin-top:28px;
+
+  display:flex;
+  justify-content:flex-end;
+}
+
+.wl-open-btn{
+
+  height:46px;
+
+  padding:0 24px;
+
+  border:none;
+  outline:none;
+
+  border-radius:12px;
+
+  cursor:pointer;
+
+  background:#00ffae;
+
+  color:#08111f;
+
+  font-size:14px;
+  font-weight:900;
+}
+
+.wl-open-btn:disabled{
+
+  opacity:0.5;
+
+  cursor:not-allowed;
+}
+
+@media (max-width:900px){
+
+  .wl-form{
+
+    grid-template-columns:1fr;
+  }
+}

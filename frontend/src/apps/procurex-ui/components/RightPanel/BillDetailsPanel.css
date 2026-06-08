@@ -1,0 +1,76 @@
+.bill-details-panel{
+
+  height:100%;
+
+  display:grid;
+
+  grid-template-rows:
+    38px
+    minmax(0,1fr);
+
+  overflow:hidden;
+
+  border-radius:12px;
+
+  background:#0d141b;
+
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+.bdp-header{
+
+  display:flex;
+  align-items:center;
+
+  padding:0 12px;
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.05);
+
+  background:#111922;
+}
+
+.bdp-title{
+
+  font-size:11px;
+  font-weight:700;
+
+  letter-spacing:1px;
+
+  color:#8ea1b2;
+}
+
+.bdp-body{
+
+  display:flex;
+  flex-direction:column;
+
+  gap:10px;
+
+  padding:12px;
+}
+
+.bdp-row{
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  gap:12px;
+}
+
+.bdp-label{
+
+  font-size:11px;
+  font-weight:700;
+
+  color:#8094a4;
+}
+
+.bdp-value{
+
+  font-size:12px;
+  font-weight:700;
+
+  color:#edf4f8;
+}

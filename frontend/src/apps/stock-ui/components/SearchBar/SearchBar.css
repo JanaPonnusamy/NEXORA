@@ -1,0 +1,202 @@
+.searchbar{
+  height:56px;
+
+  display:grid;
+  grid-template-columns: 30% 40% 30%;
+
+  align-items:center;
+
+  padding:0 16px;
+
+  border-radius:14px;
+
+  background:rgba(10,25,30,0.75);
+  backdrop-filter:blur(20px);
+
+  border:1px solid rgba(0,255,200,0.2);
+
+  transition:all 0.25s ease;
+}
+
+/* 🔥 GLOBAL DANGER */
+.searchbar.danger{
+  border-color: rgba(255,60,60,0.7);
+  box-shadow: 0 0 14px rgba(255,60,60,0.25);
+  background: rgba(40,10,10,0.65);
+}
+
+/* =========================
+   LEFT AREA
+========================= */
+.search-left-wrap{
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+
+.search-left{
+  display:flex;
+  align-items:center;
+  gap:10px;
+
+  background:rgba(255,255,255,0.05);
+  padding:8px 14px;
+
+  border-radius:12px;
+
+  border:1px solid rgba(255,255,255,0.08);
+
+  transition:all 0.25s ease;
+
+  width:100%;
+}
+
+.search-left:focus-within{
+  border-color:rgba(0,255,200,0.7);
+  box-shadow:0 0 12px rgba(0,255,200,0.3);
+  background:rgba(0,255,200,0.06);
+}
+
+.search-left input{
+  background:transparent;
+  border:none;
+  outline:none;
+
+  width:100%;
+  font-size:13px;
+
+  color:#fff;
+}
+
+/* 🔥 INPUT DANGER */
+.search-left.danger{
+  border-color: rgba(255,60,60,0.8);
+  box-shadow: 0 0 12px rgba(255,60,60,0.5);
+  background: rgba(255,60,60,0.08);
+}
+
+.search-left.danger input{
+  color:#ff6b6b;
+}
+
+/* 🔥 ICON COLOR CHANGE */
+.search-left.danger span{
+  color:#ff6b6b;
+}
+
+/* =========================
+   TOGGLE
+========================= */
+.stock-toggle{
+  height:36px;
+
+  padding:0 14px;
+  border-radius:10px;
+
+  font-size:12px;
+  font-weight:600;
+
+  cursor:pointer;
+
+  border:1px solid;
+
+  display:flex;
+  align-items:center;
+}
+
+.stock-toggle.on{
+  background:rgba(0,255,120,0.25);
+  border-color:rgba(0,255,120,0.8);
+  color:#00ff88;
+}
+
+.stock-toggle.off{
+  background:rgba(255,60,60,0.15);
+  border-color:rgba(255,60,60,0.6);
+  color:#ff6b6b;
+}
+
+/* =========================
+   CENTER INFO
+========================= */
+.search-info{
+  display:flex;
+  justify-content:center;
+  gap:28px;
+
+  font-size:13px;
+}
+
+/* NORMAL */
+.search-info span{
+  color:#aaa;
+}
+
+.search-info b{
+  color:#00ffd0;
+  font-weight:700;
+}
+
+/* 🔥 DANGER TEXT */
+.searchbar.danger .search-info span{
+  color:#ff8a8a;
+}
+
+.searchbar.danger .search-info b{
+  color:#ff4d4d;
+}
+
+/* =========================
+   RIGHT TOOLS
+========================= */
+.search-tools{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:10px;
+}
+
+/* GRID CONTROL */
+.grid-control{
+  display:flex;
+  border-radius:10px;
+  overflow:hidden;
+  border:1px solid rgba(0,255,200,0.2);
+}
+
+.grid-control button{
+  padding:6px 10px;
+  background:transparent;
+  border:none;
+  color:#aaa;
+  cursor:pointer;
+  font-size:12px;
+}
+
+.grid-control button.active{
+  background:rgba(0,255,200,0.25);
+  color:#00ffd0;
+}
+
+/* SETTINGS BUTTON */
+.gear{
+  width:38px;
+  height:38px;
+
+  border-radius:12px;
+
+  border:1px solid rgba(0,255,200,0.3);
+
+  background:rgba(0,255,200,0.08);
+
+  color:#00ffd0;
+
+  cursor:pointer;
+
+  transition:all 0.25s ease;
+}
+
+.gear:hover{
+  background:rgba(0,255,200,0.25);
+  box-shadow:0 0 12px rgba(0,255,200,0.4);
+}

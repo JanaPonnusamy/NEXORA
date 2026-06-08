@@ -1,0 +1,30 @@
+/* gridHeader.css
+   - header alignment helpers and spacing
+   - keep this separate so designers can tweak header spacing independently
+*/
+
+.procure-grid-theme .ag-header {
+  background: var(--px-header-bg);
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.procure-grid-theme .ag-header-cell {
+  padding: 6px 8px;
+  display: flex;
+  align-items: center;
+  height: 34px;
+}
+
+.px-header-left .ag-header-cell-label,
+.px-header-left .ag-header-cell-text { justify-content: flex-start; text-align: left; }
+
+.px-header-right .ag-header-cell-label,
+.px-header-right .ag-header-cell-text { justify-content: flex-end; text-align: right; }
+
+.procure-grid-theme .ag-header-cell-text {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--px-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}

@@ -1,0 +1,315 @@
+/* =========================================================
+   ROW
+========================================================= */
+
+.supplier-row{
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  gap:10px;
+
+  min-height:64px;
+
+  padding:10px 12px;
+
+  margin-bottom:8px;
+
+  border-radius:12px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(13,22,34,0.96) 0%,
+      rgba(9,16,24,0.96) 100%
+    );
+
+  border:
+    1px solid rgba(255,255,255,0.05);
+
+  cursor:pointer;
+
+  transition:
+    all 0.15s ease;
+}
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.supplier-row:hover{
+
+  border:
+    1px solid rgba(0,214,143,0.20);
+
+  transform:
+    translateY(-1px);
+}
+
+/* =========================================================
+   ACTIVE
+========================================================= */
+
+.supplier-row.active{
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0,214,143,0.24) 0%,
+      rgba(0,214,143,0.12) 100%
+    );
+
+  border:
+    1px solid rgba(0,214,143,0.42);
+
+  box-shadow:
+    0 0 0 1px rgba(0,214,143,0.14),
+    0 0 18px rgba(0,214,143,0.08);
+}
+/* =========================================================
+   LEFT
+========================================================= */
+
+.supplier-left{
+
+  flex:1;
+
+  min-width:0;
+
+  overflow:hidden;
+}
+
+/* =========================================================
+   NAME
+========================================================= */
+
+.supplier-name{
+
+  color:#ffffff;
+
+  text-shadow:
+    0 0 8px rgba(255,255,255,0.05);
+
+  font-size:13px;
+  font-weight:700;
+
+  line-height:16px;
+
+  letter-spacing:0.2px;
+
+  margin-bottom:6px;
+
+  word-break:break-word;
+
+  display:-webkit-box;
+
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+
+  overflow:hidden;
+}
+
+/* =========================================================
+   METRICS
+========================================================= */
+
+.supplier-metrics{
+
+  display:flex;
+  align-items:center;
+
+  gap:14px;
+}
+
+/* =========================================================
+   METRIC
+========================================================= */
+
+.metric{
+
+  display:flex;
+  align-items:center;
+
+  gap:4px;
+}
+
+.metric-label{
+
+  font-size:9px;
+  font-weight:700;
+
+  letter-spacing:0.6px;
+
+  opacity:0.7;
+}
+
+.metric-value{
+
+  font-size:11px;
+  font-weight:700;
+
+  line-height:11px;
+}
+
+/* =========================================================
+   VPL
+========================================================= */
+
+.metric.vpl
+.metric-label,
+
+.metric.vpl
+.metric-value{
+
+  color:#ffbf47;
+}
+
+/* =========================================================
+   ASN
+========================================================= */
+
+.metric.asn
+.metric-label,
+
+.metric.asn
+.metric-value{
+
+  color:#00d68f;
+}
+
+/* =========================================================
+   RIGHT
+========================================================= */
+
+.supplier-right{
+
+  width:20px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  flex-shrink:0;
+}
+
+/* =========================================================
+   TOGGLE
+========================================================= */
+
+.supplier-toggle{
+
+  width:14px;
+  height:14px;
+
+  border:none;
+
+  border-radius:50%;
+
+  cursor:pointer;
+
+  transition:
+    all 0.15s ease;
+}
+
+/* ON */
+
+.supplier-toggle.on{
+
+  background:#00d68f;
+
+  box-shadow:
+    0 0 10px rgba(0,214,143,0.45);
+}
+
+/* OFF */
+
+.supplier-toggle.off{
+
+  background:#475569;
+}
+
+/* =========================================================
+   COLLAPSED MODE
+========================================================= */
+
+@media (max-width: 1500px){
+
+  .supplier-row{
+
+    padding:9px 10px;
+  }
+
+  .supplier-name{
+
+    font-size:12px;
+
+    line-height:15px;
+  }
+
+  .metric-value{
+
+    font-size:15px;
+  }
+
+  .supplier-metrics{
+
+    gap:10px;
+  }
+}
+/* =========================================================
+   SUPPLIER HEADER FIX
+========================================================= */
+
+.suppliers-title,
+.suppliers-label{
+
+  color:#f4f8fc;
+
+  font-size:13px;
+  font-weight:800;
+
+  letter-spacing:0.5px;
+}
+
+/* =========================================================
+   TOTAL COUNT ALWAYS VISIBLE
+========================================================= */
+
+.suppliers-count{
+
+  color:#00d68f;
+
+  font-size:12px;
+  font-weight:800;
+
+  opacity:1 !important;
+
+  visibility:visible !important;
+
+  display:flex !important;
+
+  align-items:center;
+  justify-content:center;
+}
+
+/* COLLAPSED MODE */
+
+.procure-root.center-focus .suppliers-count{
+
+  display:flex !important;
+
+  opacity:1 !important;
+
+  visibility:visible !important;
+
+  font-size:11px;
+}
+.supplier-row.active .supplier-name{
+
+  color:#7dffcb;
+  font-weight:800;
+
+  text-shadow:
+    0 0 10px rgba(0,214,143,0.18);
+}

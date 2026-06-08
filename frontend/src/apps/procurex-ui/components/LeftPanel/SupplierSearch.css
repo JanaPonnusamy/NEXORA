@@ -1,0 +1,43 @@
+.supplier-search{
+
+  display:flex;
+  flex-direction:column;
+
+  gap:8px;
+}
+
+.ss-label{
+
+  font-size:10px;
+  font-weight:700;
+
+  letter-spacing:1px;
+
+  color:#728596;
+}
+
+.ss-input{
+
+  height:38px;
+
+  border:none;
+  outline:none;
+
+  border-radius:10px;
+
+  padding:0 12px;
+
+  background:#0d141b;
+
+  border: 1px solid rgba(255,255,255,0.04);
+
+  color:#e5edf4;
+
+  font-size:13px;
+  font-weight:500;
+}
+
+.ss-input::placeholder{
+
+  color:#627484;
+}

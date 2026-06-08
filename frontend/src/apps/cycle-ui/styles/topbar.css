@@ -1,0 +1,27 @@
+.topbar{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 18px;
+background:var(--bg-secondary);
+border:1px solid var(--border-color);
+border-radius:var(--radius-lg);
+}
+
+.topbar-left,
+.topbar-right{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.top-chip{
+height:42px;
+padding:0 16px;
+display:flex;
+align-items:center;
+border-radius:999px;
+background:var(--bg-grid);
+border:1px solid var(--border-color);
+font-weight:700;
+}

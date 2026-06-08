@@ -1,0 +1,86 @@
+.center-panel{
+
+  height:100%;
+  min-height:0;
+  min-width:0;
+
+  display:grid;
+
+  grid-template-rows:
+    auto
+    minmax(0,1fr);
+
+  gap:10px;
+
+  padding:12px;
+
+  overflow:hidden;
+}
+
+/* =========================================
+   FLEX SAFETY
+========================================= */
+
+.cp-toolbar-wrap,
+.cp-grid-wrap{
+
+  min-width:0;
+  min-height:0;
+}
+
+/* =========================================
+   GRID AREA
+========================================= */
+
+.cp-grid-wrap{
+
+  overflow:hidden;
+
+  border-radius:14px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #091018 0%,
+      #071019 100%
+    );
+
+  border:
+    1px solid rgba(255,255,255,0.04);
+}
+
+/* =========================================
+   REMOVE OLD DUPLICATE SUPPLIER UI
+========================================= */
+
+.procure-center-supplier-header,
+.procure-active-supplier-panel,
+.center-active-supplier,
+.procure-center-title,
+.cp-banner-wrap,
+.cp-filter-wrap{
+
+  display:none !important;
+}
+
+/* =========================================
+   RESPONSIVE SAFETY
+========================================= */
+
+@media (max-width:1400px){
+
+  .center-panel{
+
+    padding:10px;
+    gap:8px;
+  }
+}
+
+@media (max-width:1100px){
+
+  .center-panel{
+
+    padding:8px;
+    gap:6px;
+  }
+}

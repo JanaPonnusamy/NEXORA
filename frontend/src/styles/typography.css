@@ -1,0 +1,28 @@
+/* =========================
+   GLOBAL FONT SYSTEM
+========================= */
+
+/* SCALE BASED ON VIEWPORT */
+:root{
+
+  /* CORE SCALE */
+  --fs-xs: clamp(10px, 0.6vw, 12px);
+  --fs-sm: clamp(11px, 0.7vw, 13px);
+  --fs-md: clamp(12px, 0.8vw, 14px);
+  --fs-lg: clamp(14px, 1vw, 16px);
+
+  /* PANEL + HEADER CONSISTENCY */
+  --title-size: var(--fs-sm);
+  --text-size: var(--fs-xs);
+  --label-size: var(--fs-xs);
+
+  /* FONT WEIGHTS */
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-bold: 600;
+}
+
+/* APPLY BASE TEXT */
+body{
+  font-size: var(--text-size);
+}

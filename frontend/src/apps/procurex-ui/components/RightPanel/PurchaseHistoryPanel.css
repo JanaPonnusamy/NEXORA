@@ -1,0 +1,92 @@
+.purchase-history-panel{
+
+  height:100%;
+
+  display:grid;
+
+  grid-template-rows:
+    38px
+    minmax(0,1fr);
+
+  overflow:hidden;
+
+  border-radius:12px;
+
+  background:#0d141b;
+
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+.php-header{
+
+  display:flex;
+  align-items:center;
+
+  padding:0 12px;
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.05);
+
+  background:#111922;
+}
+
+.php-title{
+
+  font-size:11px;
+  font-weight:700;
+
+  letter-spacing:1px;
+
+  color:#8ea1b2;
+}
+
+.php-body{
+
+  min-height:0;
+
+  overflow:auto;
+
+  padding:8px;
+}
+
+.php-row{
+
+  height:34px;
+
+  display:grid;
+
+  grid-template-columns:
+    minmax(0,1fr)
+    50px
+    80px
+    62px;
+
+  align-items:center;
+
+  gap:8px;
+
+  padding:0 8px;
+
+  border-radius:8px;
+
+  color:#dce5ec;
+
+  font-size:12px;
+}
+
+.php-row:hover{
+
+  background:#141f29;
+}
+
+.php-bill{
+
+  font-weight:700;
+}
+
+.php-qty,
+.php-ptr,
+.php-date{
+
+  text-align:right;
+}

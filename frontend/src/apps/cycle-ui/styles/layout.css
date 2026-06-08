@@ -1,0 +1,39 @@
+.cycle-shell{
+width:100%;
+height:100vh;
+display:grid;
+grid-template-rows:78px 1fr 260px;
+gap:12px;
+padding:12px;
+background:var(--bg-primary);
+overflow:hidden;
+}
+
+.workspace-main{
+display:grid;
+grid-template-columns:minmax(0,1fr) 380px;
+gap:12px;
+min-height:0;
+overflow:hidden;
+}
+
+.workspace-grid,
+.workspace-side,
+.workspace-bottom{
+background:var(--bg-secondary);
+border:1px solid var(--border-color);
+border-radius:var(--radius-lg);
+overflow:hidden;
+}
+
+.workspace-grid{
+padding:12px;
+}
+
+.workspace-side{
+padding:12px;
+}
+
+.workspace-bottom{
+padding:12px;
+}

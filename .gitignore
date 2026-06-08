@@ -1,0 +1,84 @@
+# ==========================
+# ALLOW ONLY SOURCE CODE
+# ==========================
+
+# Ignore everything first
+*
+
+# Allow selected folders
+!backend/
+!core/
+!frontend/
+!store_agent/
+
+# Allow contents recursively
+!backend/**
+!core/**
+!frontend/**
+!store_agent/**
+
+# ==========================
+# IGNORE GENERATED FILES
+# ==========================
+
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+**/node_modules/
+**/dist/
+**/build/
+
+# ==========================
+# ENV
+# ==========================
+
+**/.env
+**/.env.*
+
+# ==========================
+# LOGS
+# ==========================
+
+**/*.log
+**/logs/
+
+# ==========================
+# DATABASES
+# ==========================
+
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+
+# ==========================
+# EXCEL
+# ==========================
+
+**/*.xls
+**/*.xlsx
+**/*.xlsm
+
+# ==========================
+# TEXT DUMPS
+# ==========================
+
+**/*.txt
+
+# ==========================
+# BACKUPS
+# ==========================
+
+**/*backup*/
+**/_grid_backups/
+**/_workflow_backups/
+**/_workflow_rebuild_backup/
+
+**/*.bak
+
+# ==========================
+# GIT
+# ==========================
+
+!.gitignore

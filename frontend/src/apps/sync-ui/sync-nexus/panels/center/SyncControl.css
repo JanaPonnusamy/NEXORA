@@ -1,0 +1,99 @@
+.sc-root.modern{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+/* HEADER */
+.sc-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.sc-title{
+  font-size:14px;
+  font-weight:700;
+  color:#00ffd0;
+}
+
+.sc-sub{
+  font-size:11px;
+  opacity:0.6;
+}
+
+/* STATUS */
+.sc-status{
+  padding:4px 10px;
+  border-radius:999px;
+  font-size:11px;
+  font-weight:600;
+}
+
+.sc-status.on{
+  background:rgba(0,255,150,0.2);
+  color:#00ff9c;
+  box-shadow:0 0 10px rgba(0,255,150,0.4);
+}
+
+.sc-status.off{
+  background:rgba(255,255,255,0.08);
+  color:#aaa;
+}
+
+/* BUTTON */
+.sc-action{
+  height:32px;              /* ↓ reduce height */
+  padding:0 12px;           /* control width */
+  font-size:12px;           /* reduce text weight */
+  border-radius:8px;
+
+  display:inline-flex;      /* 🔥 prevent stretch */
+  align-items:center;
+  justify-content:center;
+
+  width:auto;               /* 🔥 CRITICAL */
+  max-width:220px;          /* optional cap */
+
+  margin:0 auto;            /* center */
+}
+
+.sc-action:hover{
+  transform:scale(1.02);
+  box-shadow:0 0 16px rgba(0,255,200,0.4);
+}
+
+/* PROGRESS */
+.sc-progress-wrap{
+  height:8px;
+  background:rgba(255,255,255,0.06);
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.sc-progress-bar{
+  height:100%;
+  min-width:6px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #00ffd0,
+      #00aaff
+    );
+
+  box-shadow:
+    0 0 10px rgba(0,255,200,0.5);
+
+  transition:
+    width 0.25s ease;
+}
+
+/* STATS */
+.sc-stats{
+  display:flex;
+  justify-content:space-between;
+  font-size:11px;
+  opacity:0.8;
+}
+

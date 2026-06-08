@@ -1,0 +1,445 @@
+
+/* =====================================================
+   ROOT
+===================================================== */
+
+.procure-grid-shell{
+
+  width:100%;
+  height:100%;
+
+  min-height:0;
+
+  display:grid;
+
+  grid-template-rows:
+    42px
+    minmax(0,1fr)
+    44px;
+
+  overflow:hidden;
+
+  border-radius:12px;
+
+  background:#0d141b;
+
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+/* =====================================================
+   GRID HEADER
+===================================================== */
+
+.pg-header{
+
+  display:flex;
+  align-items:center;
+
+  padding:0 14px;
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.05);
+
+  background:
+    linear-gradient(
+      180deg,
+      #131d28 0%,
+      #101922 100%
+    );
+}
+
+.pg-title{
+
+  font-size:11px;
+  font-weight:800;
+
+  letter-spacing:1px;
+
+  color:#8ea5b7;
+}
+
+/* =====================================================
+   GRID WRAP
+===================================================== */
+
+.pg-grid-wrap{
+
+  min-width:0;
+  min-height:0;
+
+  overflow:hidden;
+}
+
+/* =====================================================
+   AG ROOT
+===================================================== */
+
+.procure-grid-theme{
+
+  width:100%;
+  height:100%;
+
+  --ag-background-color:#0d141b;
+
+  --ag-foreground-color:#dce5ec;
+
+  --ag-header-background-color:#162230;
+
+  --ag-header-foreground-color:#8da3b5;
+
+  --ag-border-color:
+    rgba(255,255,255,0.04);
+
+  --ag-row-hover-color:#16212c;
+
+  --ag-selected-row-background-color:
+    rgba(0,208,144,0.08);
+
+  --ag-font-size:12px;
+
+  --ag-font-family:
+    Inter,
+    "Segoe UI",
+    sans-serif;
+
+  border:none !important;
+}
+
+/* =====================================================
+   ROOT WRAPPER
+===================================================== */
+
+.procure-grid-theme .ag-root-wrapper{
+
+  border:none !important;
+
+  background:#0d141b;
+}
+
+.procure-grid-theme .ag-root{
+
+  border:none !important;
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.procure-grid-theme .ag-header{
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.06);
+
+  background:
+    linear-gradient(
+      180deg,
+      #172330 0%,
+      #111a24 100%
+    ) !important;
+
+  box-shadow: none;
+}
+
+.procure-grid-theme .ag-header-cell{
+
+  border-right:
+    1px solid rgba(255,255,255,0.03);
+
+  padding-left:10px !important;
+  padding-right:10px !important;
+}
+
+.procure-grid-theme .ag-header-cell-label{
+
+  justify-content:flex-start !important;
+}
+
+.procure-grid-theme .ag-header-cell-text{
+
+  color:#8ea5b7;
+
+  font-size:10px;
+  font-weight:800;
+
+  letter-spacing:1px;
+
+  text-transform:uppercase;
+}
+
+/* =====================================================
+   BODY
+===================================================== */
+
+.procure-grid-theme .ag-body{
+
+  background:#0d141b !important;
+}
+
+/* =====================================================
+   ROW
+===================================================== */
+
+.procure-grid-theme .ag-row{
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.025);
+
+  background:#0f1720;
+
+  transition:
+    background 0.12s ease;
+}
+
+.procure-grid-theme .ag-row:hover{
+
+  background:#16212c !important;
+}
+
+/* =====================================================
+   CELL
+===================================================== */
+
+.procure-grid-theme .ag-cell{
+
+  display:flex;
+  align-items:center;
+
+  padding-left:10px !important;
+  padding-right:10px !important;
+
+  border-right:
+    1px solid rgba(255,255,255,0.02);
+
+  color:#dce5ec;
+
+  background:transparent !important;
+}
+
+/* =====================================================
+   PRODUCT
+===================================================== */
+
+.product-cell{
+
+  font-size:13px;
+  font-weight:700;
+
+  color:#edf4f8;
+
+  overflow:hidden;
+  white-space:nowrap;
+  text-overflow:ellipsis;
+}
+
+/* =====================================================
+   QTY
+===================================================== */
+
+.qty-cell{
+
+  justify-content:flex-end;
+
+  font-weight:700;
+}
+
+/* =====================================================
+   CENTER
+===================================================== */
+
+.center-cell{
+
+  justify-content:center;
+}
+
+/* =====================================================
+   EDITABLE
+===================================================== */
+
+.editable-cell{
+
+  color:#79ffd3;
+
+  font-weight:800;
+}
+
+/* =====================================================
+   STATUS
+===================================================== */
+
+.status-cell{
+
+  font-size:11px;
+  font-weight:800;
+
+  text-transform:uppercase;
+}
+
+.status-cell.active{
+  color:#73e6c0;
+}
+
+.status-cell.assigned{
+  color:#59cda7;
+}
+
+.status-cell.partial{
+  color:#ffcb73;
+}
+
+.status-cell.skipped{
+  color:#ff8e8e;
+}
+
+.status-cell.failed{
+  color:#ff6666;
+}
+
+/* =====================================================
+   ACTIVE ROW
+===================================================== */
+
+.procure-grid-theme .row-active{
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0,208,144,0.18),
+      rgba(0,208,144,0.05)
+    ) !important;
+
+  border-left:
+    3px solid #00d090;
+}
+
+/* =====================================================
+   ASSIGNED
+===================================================== */
+
+.procure-grid-theme .row-assigned{
+
+  background:
+    rgba(0,160,120,0.04) !important;
+}
+
+/* =====================================================
+   PARTIAL
+===================================================== */
+
+.procure-grid-theme .row-partial{
+
+  background:
+    rgba(255,190,70,0.08) !important;
+}
+
+/* =====================================================
+   SKIPPED
+===================================================== */
+
+.procure-grid-theme .row-skipped{
+
+  background:
+    rgba(255,90,90,0.07) !important;
+}
+
+/* =====================================================
+   FAILED
+===================================================== */
+
+.procure-grid-theme .row-failed{
+
+  background:
+    rgba(255,60,60,0.12) !important;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.pg-footer{
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  padding:0 12px;
+
+  border-top:
+    1px solid rgba(255,255,255,0.05);
+
+  background:#101922;
+}
+
+/* =====================================================
+   FOOTER LEFT
+===================================================== */
+
+.pg-footer-left{
+
+  display:flex;
+  align-items:center;
+
+  gap:18px;
+}
+
+.pg-footer-stat{
+
+  font-size:11px;
+  font-weight:600;
+
+  color:#7f93a4;
+}
+
+/* =====================================================
+   FOOTER ACTIONS
+===================================================== */
+
+.pg-footer-actions{
+
+  display:flex;
+  align-items:center;
+
+  gap:10px;
+}
+
+.pg-footer-actions button{
+
+  height:30px;
+
+  padding:0 12px;
+
+  border-radius:8px;
+
+  background:#16212d;
+
+  border: 1px solid rgba(255,255,255,0.04);
+
+  color:#cbd9e2;
+
+  font-size:11px;
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.pg-footer-actions button:hover{
+
+  background:#1d2c3b;
+}
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+.procure-grid-theme .ag-body-vertical-scroll{
+
+  background:#0d141b;
+}
+
+.procure-grid-theme .ag-body-horizontal-scroll{
+
+  display:none;
+}

@@ -1,0 +1,164 @@
+/* =========================
+   PANEL
+========================= */
+.sales-panel{
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+}
+
+/* =========================
+   TITLE
+========================= */
+.sp-title{
+  height:20px;
+  display:flex;
+  align-items:center;
+  padding:0 6px;
+
+  font-size:10.5px;
+  font-weight:500;
+
+  color:#7fead9;
+  opacity:0.85;
+
+  border-bottom:1px solid rgba(0,255,200,0.08);
+}
+
+.sp-title span{
+  color:#00ffd0;
+  font-weight:600;
+}
+
+/* =========================
+   GRID (LOCKED ALIGNMENT)
+========================= */
+.sales-head,
+.sales-row{
+  display:grid;
+
+  grid-template-columns:
+    0.6fr   /* QTY */
+    1.4fr   /* DATE */
+    2.8fr   /* CUSTOMER */
+    0.8fr   /* DIS */
+    0.7fr   /* SER */
+    1.0fr;  /* BILL */
+
+  column-gap:8px;
+  align-items:center;
+}
+
+/* =========================
+   HEADER
+========================= */
+.sales-head{
+  flex:0 0 20px;
+  padding:2px 8px;
+
+  font-size:11px;
+  font-weight:700;
+
+  color:#00ffd0;
+  background:rgba(0,255,200,0.04);
+
+  border-bottom:1px solid rgba(0,255,200,0.15);
+
+  box-sizing:border-box;
+}
+
+/* 🔥 PERFECT HEADER ALIGNMENT */
+.sales-head span{
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+}
+
+.sales-head span.r{
+  justify-content:flex-end;
+}
+
+.sales-head span.c{
+  justify-content:center;
+}
+
+/* =========================
+   BODY
+========================= */
+.sales-body{
+  flex:1;
+  min-height:0;
+  overflow-y:auto;
+  padding-right:4px;
+}
+
+/* =========================
+   ROW
+========================= */
+.sales-row{
+  padding:2px 8px;
+  font-size:11px;
+
+  border-bottom:1px solid rgba(0,255,200,0.05);
+}
+
+.sales-row:hover{
+  background:rgba(0,255,200,0.08);
+}
+
+/* =========================
+   TEXT CONTROL
+========================= */
+.sales-head span,
+.sales-row span{
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+/* =========================
+   ALIGNMENT (STRICT)
+========================= */
+.r{ text-align:right; }
+.c{ text-align:center; }
+
+.date{
+  text-align:center;
+}
+
+/* 🔥 SER FINAL FIX (NO SHIFT, TRUE RIGHT) */
+.serious{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+
+  text-align:right;
+  padding-right:2px;
+}
+
+/* =========================
+   NUM FONT
+========================= */
+.num{
+  font-family:Consolas, monospace;
+}
+
+/* =========================
+   COLORS
+========================= */
+.qty{ color:#00ffaa; font-weight:700; }
+.customer{ color:#a0d8ff; }
+.dis{ color:#ffaa00; }
+.serious{ color:#ff88cc; }
+.bill{ color:#ffffff; }
+
+/* =========================
+   EMPTY STATE
+========================= */
+.empty{
+  padding:6px;
+  font-size:10px;
+  opacity:0.6;
+  text-align:center;
+}

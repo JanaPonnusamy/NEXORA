@@ -1,0 +1,178 @@
+
+.procure-root{
+
+  width:100vw;
+  height:100vh;
+
+  overflow:hidden;
+
+  display:grid;
+
+  grid-template-rows:
+    58px
+    minmax(0,1fr)
+    34px;
+
+  background:#091018;
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.px-header{
+
+  min-width:0;
+  min-height:0;
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.05);
+
+  background:
+    linear-gradient(
+      180deg,
+      #101922,
+      #0d141b
+    );
+
+  z-index:20;
+}
+
+/* =====================================================
+   BODY
+===================================================== */
+
+.px-body{
+
+  min-width:0;
+  min-height:0;
+
+  overflow:hidden;
+
+  display:grid;
+
+  gap:10px;
+
+  padding:10px;
+
+  transition:
+    grid-template-columns 0.18s ease;
+}
+
+/* =====================================================
+   LEFT FOCUS
+===================================================== */
+
+.procure-root.left-focus .px-body{
+
+  grid-template-columns:
+    22%
+    minmax(0,1fr)
+    15%;
+}
+
+/* =====================================================
+   CENTER FOCUS
+===================================================== */
+
+.procure-root.center-focus .px-body{
+
+  grid-template-columns:
+    12%
+    minmax(0,1fr)
+    28%;
+}
+
+/* =====================================================
+   PANELS
+===================================================== */
+
+.px-left,
+.px-center,
+.px-right{
+
+  min-width:0;
+  min-height:0;
+
+  overflow:hidden;
+
+  border-radius:14px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255,255,255,0.015),
+      rgba(255,255,255,0.01)
+    );
+
+  border:
+    1px solid rgba(255,255,255,0.04);
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.px-footer{
+
+  display:flex;
+  align-items:center;
+
+  gap:18px;
+
+  padding:0 14px;
+
+  border-top:
+    1px solid rgba(255,255,255,0.05);
+
+  background:#0c1218;
+
+  color:#8295a6;
+
+  font-size:11px;
+  font-weight:700;
+
+  letter-spacing:0.4px;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width:1600px){
+
+  .procure-root.left-focus .px-body{
+
+    grid-template-columns:
+      28%
+      minmax(0,1fr)
+      20%;
+  }
+
+  .procure-root.center-focus .px-body{
+
+    grid-template-columns:
+      12%
+      minmax(0,1fr)
+      30%;
+  }
+}
+
+@media (max-width:1366px){
+
+  .procure-root.left-focus .px-body{
+
+    grid-template-columns:
+      26%
+      minmax(0,1fr)
+      22%;
+  }
+
+  .procure-root.center-focus .px-body{
+
+    grid-template-columns:
+      10%
+      minmax(0,1fr)
+      32%;
+  }
+}

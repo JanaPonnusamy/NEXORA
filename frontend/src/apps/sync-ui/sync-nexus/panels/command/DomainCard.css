@@ -1,0 +1,41 @@
+.dc-card{
+  padding:10px;
+  border-radius:12px;
+  border:1px solid rgba(0,255,200,0.1);
+  transition:0.2s;
+}
+
+.dc-card.active{
+  border-color:#00ffd0;
+  box-shadow:0 0 12px rgba(0,255,200,0.3);
+}
+
+/* 🔥 FIX HEADER NOT APPLYING */
+.dc-header{
+  display:flex;
+  flex-direction:column;
+  margin-bottom:10px;
+}
+
+.dc-left{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.dc-title{
+  font-weight:600;
+  font-size:13px;
+}
+
+.dc-meta{
+  font-size:11px;
+  color:#00ffd0;
+}
+
+/* 🔥 STORE LIST */
+.domain-stores{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}

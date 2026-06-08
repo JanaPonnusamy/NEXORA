@@ -1,0 +1,7 @@
+/* procure.root.css */
+
+@import "./theme.css";
+@import "./typography.css";
+@import "./procure.theme.css";
+@import "./procurex.layout.css";
+@import "./aggrid.procure.css";

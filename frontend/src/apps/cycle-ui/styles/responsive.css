@@ -1,0 +1,13 @@
+@media(max-width:1400px){
+
+.cycle-shell{
+height:auto;
+overflow:auto;
+grid-template-rows:auto auto auto;
+}
+
+.workspace-main{
+grid-template-columns:1fr;
+}
+
+}
